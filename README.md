@@ -1,40 +1,69 @@
 # OCR GCSE Computer Science (J277) Revision Hub
 
+[![Live site](https://img.shields.io/badge/live%20site-online-0B6E8F)](https://phangregina-dev.github.io/ocr-j277-revision/)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+
 A free, single-page revision site for **OCR GCSE Computer Science J277**, organised by the official specification headings (spec v3.1).
 
-## What's inside
+**Live site:** https://phangregina-dev.github.io/ocr-j277-revision/
+
+## Features
 
 | Feature | Details |
 |---|---|
 | Topic explorer | 8 topics with notes, filterable by paper |
 | Practice quiz | 75 exam-style questions, filter by topic and Foundation/Higher; missed questions are listed at the end with explanations |
 | Flashcards | 75 terms with flip animation, shuffle and topic filter (keyboard: Enter/Space to flip, arrows to move) |
-| Cheat sheet | OCR reference-language syntax, formulae and quick facts |
+| Cheat sheet | OCR Exam Reference Language syntax, formulae and quick facts |
 | Algorithm visualiser | Animated bubble, merge and insertion sort, plus linear and binary search |
 | Exam tips | 12 strategy tips |
 
-## Topics covered
+No build step, no dependencies and no tracking.
 
-**Paper 2 — Computational thinking, algorithms and programming (J277/02)**
+## Specification coverage
 
-- 2.1 Algorithms
-- 2.2 Programming fundamentals
-- 2.3 Producing robust programs
-- 2.4 Boolean logic
-- 2.5 Programming languages and IDEs
+**Paper 2: Computational thinking, algorithms and programming (J277/02)**
 
-**Paper 1 — Computer systems (J277/01)** (selected topics)
+- [x] 2.1 Algorithms
+- [x] 2.2 Programming fundamentals
+- [x] 2.3 Producing robust programs
+- [x] 2.4 Boolean logic
+- [x] 2.5 Programming languages and IDEs
 
-- 1.2 Memory and storage, including data representation
-- 1.3–1.4 Networks, connections, protocols and network security
-- 1.6 Ethical, legal, cultural and environmental impacts
+**Paper 1: Computer systems (J277/01)**
 
-Paper 1 topics 1.1 (systems architecture) and 1.5 (systems software) are not covered yet.
+- [ ] 1.1 Systems architecture
+- [x] 1.2 Memory and storage, including data representation
+- [x] 1.3 Computer networks, connections and protocols
+- [x] 1.4 Network security
+- [ ] 1.5 Systems software
+- [x] 1.6 Ethical, legal, cultural and environmental impacts
 
-## Run it
+## Project structure
 
-Open `index.html` in a browser, or publish with GitHub Pages (set the source to the `main` branch, root folder). No build step and no dependencies.
+```
+.
+├── index.html    # The full revision site (single page: HTML, CSS and JavaScript)
+├── README.md
+└── LICENSE
+```
 
-## Note
+## Running locally
 
-This is an independent revision aid and is not affiliated with or endorsed by OCR. Always check the official specification and past papers.
+No installation is needed. Clone the repository and open `index.html` in a browser:
+
+```bash
+git clone https://github.com/phangregina-dev/ocr-j277-revision.git
+cd ocr-j277-revision
+open index.html        # macOS; on Windows use: start index.html
+```
+
+## Deployment
+
+Published with GitHub Pages from the `main` branch (root folder).
+
+> This is an independent revision aid. It is not affiliated with or endorsed by OCR. Always check the official specification and past papers.
+
+## Licence
+
+© 2026 Regina John-Charles. Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](LICENSE). You may share and adapt this material for non-commercial use, with credit, under the same licence.
